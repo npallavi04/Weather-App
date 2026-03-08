@@ -1,0 +1,187 @@
+body {
+font-family: "Poppins", sans-serif;
+background: linear-gradient(to bottom right, #e3f2fd, #ffffff);
+color: #333;
+transition: 0.3s;
+}
+
+/* Navbar */
+.navbar {
+background: #1976d2 !important;
+}
+
+.navbar-brand,
+.nav-link {
+font-weight: 600 !important;
+color: white !important;
+}
+
+/* Cards */
+.card {
+border-radius: 18px;
+transition: 0.3s ease-in-out;
+background: rgba(255, 255, 255, 0.9);
+}
+
+.card-hover:hover {
+transform: translateY(-6px);
+box-shadow: 0px 12px 22px rgba(0, 0, 0, 0.2);
+}
+
+.card-header {
+font-size: 18px;
+border-radius: 18px 18px 0 0;
+}
+
+.card-body h2 {
+font-size: 2.2rem;
+margin-bottom: 15px;
+}
+
+/* Table */
+.table {
+border-radius: 15px;
+overflow: hidden;
+}
+
+.table-hover tbody tr:hover {
+background-color: #eaf2ff;
+}
+
+/* =========================
+DARK MODE
+========================= */
+
+body.dark {
+background: #121212;
+color: #f8f9fa;
+}
+
+/* Navbar Dark */
+body.dark .navbar {
+background: #0d47a1 !important;
+}
+
+/* Cards Dark */
+body.dark .card {
+background: #1e1e1e;
+color: #ffffff;
+}
+
+/* Table Dark */
+body.dark .table {
+--bs-table-bg: #1e1e1e;
+--bs-table-striped-bg: #262626;
+--bs-table-hover-bg: #333333;
+color: white;
+}
+
+/* Remove Bootstrap light striping */
+body.dark .table-striped > tbody > tr:nth-of-type(odd) {
+background-color: #262626;
+}
+
+body.dark .table-striped > tbody > tr:nth-of-type(even) {
+background-color: #1e1e1e;
+}
+
+body.dark .table-hover tbody tr:hover {
+background-color: #333333;
+}
+
+/* Toggle Button */
+#darkToggle {
+position: fixed;
+bottom: 20px;
+right: 20px;
+padding: 10px 16px;
+border-radius: 25px;
+border: none;
+font-size: 16px;
+background: #1976d2;
+color: white;
+cursor: pointer;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+transition: 0.3s;
+}
+
+#darkToggle:hover {
+background: #0d47a1;
+}
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+/* Tablet */
+
+@media (max-width: 992px) {
+
+  h1 {
+    font-size: 28px;
+  }
+
+  .card-body h2 {
+    font-size: 1.8rem;
+  }
+
+  .navbar form {
+    margin-top: 10px;
+    width: 100%;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+  h1 {
+    font-size: 24px;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+
+  .card-body h2 {
+    font-size: 1.6rem;
+  }
+
+  .table {
+    font-size: 13px;
+  }
+
+  #darkToggle {
+    bottom: 15px;
+    right: 15px;
+    font-size: 14px;
+    padding: 8px 14px;
+  }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 480px) {
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .navbar-brand {
+    font-size: 18px;
+  }
+
+  .card-header {
+    font-size: 16px;
+  }
+
+  .card-body h2 {
+    font-size: 1.4rem;
+  }
+
+  .table {
+    font-size: 12px;
+  }
+
+}

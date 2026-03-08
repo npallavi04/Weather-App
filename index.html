@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weather App 🌤️</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.3/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow">
+    <div class="container-fluid">
+      <a class="navbar-brand fw-bold" href="#">🌤️ Weather App</a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">
+              Popular Cities
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item city-option" href="#">Mumbai</a></li>
+              <li><a class="dropdown-item city-option" href="#">Delhi</a></li>
+              <li><a class="dropdown-item city-option" href="#">Raipur</a></li>
+              <li><a class="dropdown-item city-option" href="#">Hyderabad</a></li>
+              <li><a class="dropdown-item city-option" href="#">Paris</a></li>
+              <li><a class="dropdown-item city-option" href="#">New York</a></li>
+            </ul>
+          </li>
+        </ul>
+
+        <button id="darkToggle" class="btn btn-dark me-3">🌙 Dark Mode</button>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" id="city" type="search" placeholder="Search city...">
+          <button class="btn btn-warning" type="submit" id="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="container my-5">
+    <h1 class="text-center mb-5">Weather for <span id="cityName">Durg</span></h1>
+
+    <!-- Weather Cards -->
+    <div class="row g-4" id="weatherCards">
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm card-hover">
+          <div class="card-header text-bg-primary">
+            Temperature Info
+          </div>
+          <div class="card-body">
+            <h2 id="temp2"></h2>
+            <ul class="list-unstyled mt-3 mb-0">
+              <li>Current: <span id="temp"></span>°C</li>
+              <li>Min: <span id="temp_min"></span>°C</li>
+              <li>Max: <span id="temp_max"></span>°C</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm card-hover">
+          <div class="card-header text-bg-primary">
+            Wind Info
+          </div>
+          <div class="card-body">
+            <h2 id="speed2"></h2>
+            <ul class="list-unstyled mt-3 mb-0">
+              <li>Speed: <span id="speed"></span> Km/hr</li>
+              <li>Degree: <span id="deg"></span></li>
+              <li>Ground Level: <span id="grnd_level"></span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card text-center shadow-sm card-hover">
+          <div class="card-header text-bg-primary">
+            Humidity Info
+          </div>
+          <div class="card-body">
+            <h2 id="humidity2"></h2>
+            <ul class="list-unstyled mt-3 mb-0">
+              <li>Humidity: <span id="humidity"></span>%</li>
+              <li>Feels Like: <span id="feels_like"></span>°C</li>
+              <li>Sunrise: <span id="sunrise"></span></li>
+              <li>Sunset: <span id="sunset"></span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Weather Table -->
+    <h2 class="text-center my-5">Other Cities Weather</h2>
+    <div class="table-responsive shadow-sm rounded">
+      <table class="table table-striped table-hover text-center align-middle mb-5">
+        <thead class="table-primary">
+          <tr>
+            <th>City</th>
+            <th>Feels Like</th>
+            <th>Humidity</th>
+            <th>Max Temp</th>
+            <th>Min Temp</th>
+            <th>Temp</th>
+            <th>Sunrise</th>
+            <th>Sunset</th>
+            <th>Wind Speed</th>
+            <th>Wind Degree</th>
+          </tr>
+        </thead>
+        <tbody id="cityTable">
+          <tr id="Lucknow"><th class="text-start">Lucknow</th></tr>
+          <tr id="Gujarat"><th class="text-start">Gujarat</th></tr>
+          <tr id="Kolkata"><th class="text-start">Kolkata</th></tr>
+          <tr id="Bangalore"><th class="text-start">Bangalore</th></tr>
+          <tr id="Rajasthan"><th class="text-start">Rajasthan</th></tr>
+          <tr id="Goa"><th class="text-start">Goa</th></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
